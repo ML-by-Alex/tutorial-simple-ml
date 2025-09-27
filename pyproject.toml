@@ -1,0 +1,15 @@
+
+[project]
+name = "tutorial-simple-ml"
+version = "0.1.0"
+description = "Tutorial: simple linear regression with gradient descent from scratch."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Maintainers" }]
+dependencies = [
+    "numpy>=1.21.0",
+    "matplotlib>=3.5.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
